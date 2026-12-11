@@ -1,2 +1,2 @@
-# vaultwarden-docker
-Valutwarden with docker compose
+# Vaultwarden Docker
+Valutwarden with docker compose, open https with ngrok.
